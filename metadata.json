@@ -1,0 +1,6 @@
+{
+  "name": "DevEngine Portfolio",
+  "description": "A sleek, dark-themed technical portfolio for Anderson Ocaña, specializing in automation, clean architecture, and system integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
